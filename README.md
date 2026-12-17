@@ -55,7 +55,6 @@ MPT_Ctx_Destroy(&ctx, false, false);
 ## 文档
 
 - [`MPT-msg_介绍.md`](./MPT-msg_介绍.md) — 整体介绍、层次、类型系统、设计要点
-- [`MPT-msg_测试计划.md`](./MPT-msg_测试计划.md) — 测试计划（含六端）
 
 ## 测试
 
