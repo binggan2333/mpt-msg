@@ -1,6 +1,3 @@
-# mpt-msg
-Micro Parameter Message — a message format in MPT (Micro Parameter Transfer) framework
-
 # MPT-msg
 
 **MPT-M = Micro Parameter Message** — a message format in **MPT (Micro Parameter Transfer)** framework.
